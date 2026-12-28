@@ -1,0 +1,10 @@
+{
+  "name": "ascii-scenes",
+  "version": "1.0.0",
+  "description": "Ten ASCII backdrops that move with the cursor and with what Claude is doing, from a wheat field and a koi pond to a neon spider and a giant snake",
+  "author": { "name": "Lawbster" },
+  "repository": "https://github.com/lawbsterdev/ascii-scenes",
+  "license": "MIT",
+  "keywords": ["theme", "backdrop", "ascii", "animation", "desktop"],
+  "types": "./types/index.d.ts"
+}

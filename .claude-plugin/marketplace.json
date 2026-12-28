@@ -1,0 +1,12 @@
+{
+  "name": "lawbster",
+  "description": "Animated backdrops for the Claude Code desktop app",
+  "owner": { "name": "Lawbster" },
+  "plugins": [
+    {
+      "name": "ascii-scenes",
+      "description": "Ten ASCII backdrops that move with the cursor and with what Claude is doing",
+      "source": "./"
+    }
+  ]
+}
